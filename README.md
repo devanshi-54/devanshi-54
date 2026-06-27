@@ -1,16 +1,56 @@
-## Hi there 👋
+# Hi 👋 I'm Devanshi Lakhatriya
 
-<!--
-**devanshi-54/devanshi-54** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Diploma Computer Engineering Graduate (2026)
 
-Here are some ideas to get you started:
+💻 Java Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📱 Android Developer
+
+🌐 Learning Shopify & Frontend Development
+
+---
+
+## 🚀 About Me
+
+- 🎓 Diploma in Computer Engineering (CGPA: 7.95)
+- 💻 Passionate about Java and Web Development
+- 📱 Built Android applications using Java
+- 🛍️ Currently learning Shopify Development
+- 🌱 Always learning new technologies
+
+---
+
+## 💻 Technical Skills
+
+### Languages
+- Java
+- SQL
+
+### Frameworks
+- Android Development
+
+### Tools
+- Git
+- GitHub
+- Android Studio
+- VS Code
+
+---
+
+## 🏆 Certifications
+
+- Get Started with Google Workspace Tools Skill Badge
+- Implement Load Balancing on Compute Engine Skill Badge
+
+---
+
+## 📫 Connect With Me
+
+📧 Email:
+devanshilakhatriya50@gmail.com
+
+🔗 LinkedIn:
+https://linkedin.com/in/devanshi-lakhatariya-16a303344
+
+🐙 GitHub:
+https://github.com/devanshi-54
